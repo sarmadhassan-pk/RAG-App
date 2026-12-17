@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap');
+
+.block-container { max-width: 840px; padding-top: 4rem; }
+h1, h2, .brand, .card b { font-family: 'Bricolage Grotesque', sans-serif !important; }
+header[data-testid="stHeader"] { background: transparent; }
+
+.brand { font-size: 1.5rem; font-weight: 800; margin-bottom: 1rem; }
+.brand span, .hero mark {
+  background: linear-gradient(transparent 58%, #ffe45c 58% 92%, transparent 92%);
+  color: inherit; padding: 0 .1em;
+}
+.brand span { color: #17132e; background: #ffe45c; border-radius: 4px; }
+
+.hero { text-align: center; padding: 1.5rem 0 2rem; }
+.hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.08; letter-spacing: -.03em; font-weight: 800; }
+.hero p { color: #5d5878; font-size: 1.1rem; max-width: 34rem; margin: 1rem auto 0; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+.card { background: #fff; border: 1px solid #e6e3f4; border-radius: 16px; padding: 1.25rem;
+        box-shadow: 0 12px 32px -20px rgba(75, 50, 190, .45); }
+.card b { display: block; font-size: 1.1rem; margin-bottom: .35rem; }
+.card span { color: #5d5878; font-size: .93rem; }
+
+.doc { background: linear-gradient(120deg, #17132e, #4a2fc4); color: #fff;
+       border-radius: 16px; padding: 1.1rem 1.4rem; margin-bottom: 1rem; overflow-wrap: anywhere; }
+.doc b { display: block; font-size: 1.1rem; }
+.doc span { color: #d9d2ff; font-size: .9rem; }
+
+[data-testid="stChatMessage"] { background: #fff; border: 1px solid #e6e3f4; border-radius: 16px; padding: 1rem 1.2rem; }
+
+.stButton button { font-weight: 600; transition: border-color .15s, box-shadow .15s; }
+.stButton button:hover { box-shadow: 0 8px 20px -10px rgba(109, 74, 255, .7); }
+
+[data-testid="stExpander"] [data-testid="stText"] {
+  white-space: pre-wrap; background: #fff6bd; color: #17132e; padding: .8rem; border-radius: 8px;
+}
