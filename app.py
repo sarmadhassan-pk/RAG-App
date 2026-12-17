@@ -544,7 +544,7 @@ else:
     question = st.chat_input("Ask anything about your document...")
     if question:
         st.session_state.messages.append({"role": "user", "content": question})
-        with st.chat_message("user", avatar="🧑‍💻"):
+        with st.chat_message("user", avatar="✨"):
             st.markdown(question)
 
         with st.chat_message("assistant", avatar="✦"):
