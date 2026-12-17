@@ -1,0 +1,7 @@
+streamlit>=1.40
+pypdf>=5.0
+fastembed>=0.5
+tokenizers>=0.20
+faiss-cpu>=1.9
+numpy
+groq>=0.30
