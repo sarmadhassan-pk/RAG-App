@@ -531,7 +531,7 @@ else:
 
     # Render conversation history
     for message in st.session_state.messages:
-        with st.chat_message(message["role"], avatar="🧑‍💻" if message["role"] == "user" else "✦"):
+        with st.chat_message(message["role"], avatar="✨" if message["role"] == "user" else "✦"):
             st.markdown(message["content"])
             if message.get("sources"):
                 with st.expander(f"View {len(message['sources'])} retrieved source passages"):
